@@ -9,7 +9,7 @@ page on [openmods](https://openmods.nexus).
 ## How it works
 
 The game keeps its texts in one file per language in its `ProjectPBZ-Windows.pak`. The mod replaces the English one,
-`ProjectPBZ/Content/Localization/Game/en-US/Game.locres` (locres version 3, namespace `Default`, 11135 entries), with
+`ProjectPBZ/Content/Localization/Game/en-US/Game.locres` (locres version 3, namespace `Default`, 11256 entries in patch 1.0304629), with
 a copy in which one text changes:
 
 | Namespace | Key | Game | Mod |

@@ -27,7 +27,7 @@ Nothing to do: play the game in English and look at the main menu.
 
 ## Compatibility
 
-- Game version: Release (Steam build 26266538) (`CL-301524_JKS-17219`).
+- Game version: patch 1.0304629 of 2026-11-28 (Steam build 26936481, `CL-304629_JKS-17496`). Version 1.0 was made for the release build and brings back the release's English texts on this patch; use 1.1.
 - No UE4SS needed.
 - The mod replaces the game's English text file, `ProjectPBZ/Content/Localization/Game/en-US/Game.locres` (every
   English text of the game, with one of them changed). A mod that replaces the same file, for example another text
